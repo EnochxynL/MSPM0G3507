@@ -5,6 +5,7 @@ deviceName: null
 packDir: null
 srcDirs:
   - source
+  - User_Bsp
 virtualFolder:
   name: <virtual_root>
   files:
@@ -24,6 +25,7 @@ targets:
         - include
         - source
         - libraries
+        - User_Bsp
       libList:
         - source
         - libraries

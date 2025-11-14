@@ -34,14 +34,14 @@
  *  ============ ti_msp_dl_config.h =============
  *  Configured MSPM0 DriverLib module declarations
  *
- *  DO NOT EDIT - This file is generated for the LP_MSPM0G3507
+ *  DO NOT EDIT - This file is generated for the MSPM0G350X
  *  by the SysConfig tool.
  */
 #ifndef ti_msp_dl_config_h
 #define ti_msp_dl_config_h
 
-#define CONFIG_LP_MSPM0G3507
-#define CONFIG_MSPM0G3507
+#define CONFIG_MSPM0G350X
+#define CONFIG_MSPM0G3505
 
 #if defined(__ti_version__) || defined(__TI_COMPILER_VERSION__)
 #define SYSCONFIG_WEAK __attribute__((weak))
@@ -80,7 +80,7 @@ extern "C" {
 
 /* Defines for UART_0 */
 #define UART_0_INST                                                        UART0
-#define UART_0_INST_FREQUENCY                                              32768
+#define UART_0_INST_FREQUENCY                                            4000000
 #define UART_0_INST_IRQHandler                                  UART0_IRQHandler
 #define UART_0_INST_INT_IRQN                                      UART0_INT_IRQn
 #define GPIO_UART_0_RX_PORT                                                GPIOA
@@ -92,11 +92,78 @@ extern "C" {
 #define GPIO_UART_0_IOMUX_RX_FUNC                      IOMUX_PINCM22_PF_UART0_RX
 #define GPIO_UART_0_IOMUX_TX_FUNC                      IOMUX_PINCM21_PF_UART0_TX
 #define UART_0_BAUD_RATE                                                  (9600)
-#define UART_0_IBRD_33_kHZ_9600_BAUD                                         (1)
-#define UART_0_FBRD_33_kHZ_9600_BAUD                                         (9)
+#define UART_0_IBRD_4_MHZ_9600_BAUD                                         (26)
+#define UART_0_FBRD_4_MHZ_9600_BAUD                                          (3)
 
 
 
+
+/* Defines for SPI */
+#define SPI_INST                                                           SPI1
+#define SPI_INST_IRQHandler                                     SPI1_IRQHandler
+#define SPI_INST_INT_IRQN                                         SPI1_INT_IRQn
+#define GPIO_SPI_PICO_PORT                                                GPIOB
+#define GPIO_SPI_PICO_PIN                                        DL_GPIO_PIN_15
+#define GPIO_SPI_IOMUX_PICO                                     (IOMUX_PINCM32)
+#define GPIO_SPI_IOMUX_PICO_FUNC                     IOMUX_PINCM32_PF_SPI1_PICO
+#define GPIO_SPI_POCI_PORT                                                GPIOB
+#define GPIO_SPI_POCI_PIN                                        DL_GPIO_PIN_14
+#define GPIO_SPI_IOMUX_POCI                                     (IOMUX_PINCM31)
+#define GPIO_SPI_IOMUX_POCI_FUNC                     IOMUX_PINCM31_PF_SPI1_POCI
+/* GPIO configuration for SPI */
+#define GPIO_SPI_SCLK_PORT                                                GPIOB
+#define GPIO_SPI_SCLK_PIN                                        DL_GPIO_PIN_16
+#define GPIO_SPI_IOMUX_SCLK                                     (IOMUX_PINCM33)
+#define GPIO_SPI_IOMUX_SCLK_FUNC                     IOMUX_PINCM33_PF_SPI1_SCLK
+#define GPIO_SPI_CS1_PORT                                                 GPIOA
+#define GPIO_SPI_CS1_PIN                                         DL_GPIO_PIN_27
+#define GPIO_SPI_IOMUX_CS1                                      (IOMUX_PINCM60)
+#define GPIO_SPI_IOMUX_CS1_FUNC                 IOMUX_PINCM60_PF_SPI1_CS1_POCI1
+
+
+
+/* Port definition for Pin Group BLK */
+#define BLK_PORT                                                         (GPIOB)
+
+/* Defines for PIN_19: GPIOB.19 with pinCMx 45 on package pin 16 */
+#define BLK_PIN_19_PIN                                          (DL_GPIO_PIN_19)
+#define BLK_PIN_19_IOMUX                                         (IOMUX_PINCM45)
+/* Port definition for Pin Group CS */
+#define CS_PORT                                                          (GPIOA)
+
+/* Defines for PIN_23: GPIOA.23 with pinCMx 53 on package pin 24 */
+#define CS_PIN_23_PIN                                           (DL_GPIO_PIN_23)
+#define CS_PIN_23_IOMUX                                          (IOMUX_PINCM53)
+/* Port definition for Pin Group DC */
+#define DC_PORT                                                          (GPIOB)
+
+/* Defines for PIN_24: GPIOB.24 with pinCMx 52 on package pin 23 */
+#define DC_PIN_24_PIN                                           (DL_GPIO_PIN_24)
+#define DC_PIN_24_IOMUX                                          (IOMUX_PINCM52)
+/* Port definition for Pin Group RES */
+#define RES_PORT                                                         (GPIOB)
+
+/* Defines for PIN_20: GPIOB.20 with pinCMx 48 on package pin 19 */
+#define RES_PIN_20_PIN                                          (DL_GPIO_PIN_20)
+#define RES_PIN_20_IOMUX                                         (IOMUX_PINCM48)
+/* Port definition for Pin Group MOSI */
+#define MOSI_PORT                                                        (GPIOA)
+
+/* Defines for PIN_28: GPIOA.28 with pinCMx 3 on package pin 35 */
+#define MOSI_PIN_28_PIN                                         (DL_GPIO_PIN_28)
+#define MOSI_PIN_28_IOMUX                                         (IOMUX_PINCM3)
+/* Port definition for Pin Group SCLK */
+#define SCLK_PORT                                                        (GPIOA)
+
+/* Defines for PIN_31: GPIOA.31 with pinCMx 6 on package pin 39 */
+#define SCLK_PIN_31_PIN                                         (DL_GPIO_PIN_31)
+#define SCLK_PIN_31_IOMUX                                         (IOMUX_PINCM6)
+/* Port definition for Pin Group CS1 */
+#define CS1_PORT                                                         (GPIOB)
+
+/* Defines for PIN: GPIOB.17 with pinCMx 43 on package pin 14 */
+#define CS1_PIN_PIN                                             (DL_GPIO_PIN_17)
+#define CS1_PIN_IOMUX                                            (IOMUX_PINCM43)
 
 
 /* Port definition for Pin Group GPIO_LEDS */
@@ -116,7 +183,9 @@ void SYSCFG_DL_initPower(void);
 void SYSCFG_DL_GPIO_init(void);
 void SYSCFG_DL_SYSCTL_init(void);
 void SYSCFG_DL_UART_0_init(void);
+void SYSCFG_DL_SPI_init(void);
 
+void SYSCFG_DL_SYSTICK_init(void);
 
 bool SYSCFG_DL_saveConfiguration(void);
 bool SYSCFG_DL_restoreConfiguration(void);
